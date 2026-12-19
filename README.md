@@ -18,6 +18,7 @@ Skill e tarefas de gestão de tráfego com IA — o padrão que o Lucas Wisky ap
 | `docs/funil-3-timmings.md` | Funil 3 Timmings — funil de conteúdo de 3 fases (atração, qualificação, conversão) para perfil estabelecido, verba 50/25/25 a partir de R$ 2.000/mês. |
 | `docs/analise-3-timmings.md` | Análise Funil 3 Timmings — fases 1 e 2 iguais ao WAR / Pão com Ovo, fase 3 por custo por resultado e conversão do clique, volume mínimo de 5.000 impressões, rotação semanal e relatórios (diário 1x/dia + semanal em PDF). |
 | `docs/colunas-3-timmings.md` | Colunas padrão de análise do 3 Timmings: preset "3 Timmings", 25 colunas e 11 métricas personalizadas. |
+| `docs/corredor-polones.md` | Corredor Polonês (CP60) — funil de conteúdo de 4 fases (atração, qualificação fase 1, qualificação fase 2 e quarta fase) para lançamento (captação de lead) e perpétuo (conversão), verba a partir de R$ 5.000/mês nos dois regimes. |
 | `docs/arsenal-de-escala.md` | Arsenal de Escala — venda direta de infoproduto: medalhas do teste (ouro/prata/bronze), pré-escala Triple One e 1>4>4+, teste comparativo, escalar dentro do teste, escala CBO500/CBO1000 por ângulos e os 18 tipos de ângulo. |
 | `docs/colunas-trafego-direto.md` | Colunas padrão de análise do tráfego direto: preset "Tráfego direto", 19 colunas e 5 métricas personalizadas. |
 | `tarefas/checklist-subir-teste.md` | Checklist para subir um teste de criativo do zero. |
@@ -28,6 +29,7 @@ Skill e tarefas de gestão de tráfego com IA — o padrão que o Lucas Wisky ap
 | `tarefas/checklist-analise-war-pao-com-ovo.md` | Checklist da análise WAR + Pão com Ovo (leitura das fases, rotação e relatórios). |
 | `tarefas/checklist-funil-3-timmings.md` | Checklist para subir e operar o Funil 3 Timmings (3 fases). |
 | `tarefas/checklist-analise-3-timmings.md` | Checklist da análise do Funil 3 Timmings (leitura das três fases, rotação, públicos e relatórios). |
+| `tarefas/checklist-corredor-polones.md` | Checklist para subir e operar o Corredor Polonês (CP60 — qualificação de audiência, perpétuo e período de lançamento). |
 | `tarefas/checklist-arsenal-de-escala.md` | Checklist para operar o Arsenal de Escala (teste, pré-escala e escala de infoproduto). |
 | `tarefas/desafio-prospeccao.md` | Desafio de prospecção de 30 dias para fechar clientes de gestão de tráfego. |
 
